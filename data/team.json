@@ -1,0 +1,29 @@
+{
+  "team": [
+    {
+      "name": "Sarah Johnson",
+      "title": "Executive Director",
+      "bio": "With over 15 years of experience in nonprofit leadership, Sarah brings passion and strategic vision to our organization's mission of community empowerment.",
+      "image": "/placeholder-user.jpg"
+    },
+    {
+      "name": "Michael Chen",
+      "title": "Program Director",
+      "bio": "Michael oversees our community programs and initiatives, ensuring they effectively address local needs and create meaningful impact for those we serve.",
+      "image": "/placeholder-user.jpg"
+    },
+    {
+      "name": "Dr. Emily Rodriguez",
+      "title": "Community Outreach Coordinator",
+      "bio": "Dr. Rodriguez builds bridges between our organization and the communities we serve, fostering partnerships that strengthen our collective impact.",
+      "image": "/placeholder-user.jpg"
+    },
+    {
+      "name": "James Thompson",
+      "title": "Development Manager",
+      "bio": "James leads our fundraising efforts and donor relations, ensuring we have the resources needed to expand our programs and reach more people.",
+      "image": "/placeholder-user.jpg"
+    }
+  ]
+}
+

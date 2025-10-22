@@ -1,0 +1,65 @@
+{
+  "events": [
+    {
+      "slug": "community-health-fair-2025-03-15",
+      "title": "Community Health Fair",
+      "date": "2025-03-15",
+      "time": "10:00 AM - 4:00 PM",
+      "location": "Community Center, 123 Main Street",
+      "description": "Join us for a day of free health screenings, wellness workshops, and community resources to support healthy living for all. Healthcare professionals will be on-site providing blood pressure checks, diabetes screenings, and health education.",
+      "image": "/community-health-fair-volunteers.jpg",
+      "status": "published"
+    },
+    {
+      "slug": "youth-leadership-workshop-2025-03-22",
+      "title": "Youth Leadership Workshop",
+      "date": "2025-03-22",
+      "time": "2:00 PM - 6:00 PM",
+      "location": "Main Library, Conference Room A",
+      "description": "Empowering young leaders with skills and knowledge to make a positive impact in their communities through interactive workshops. Topics include public speaking, project management, and community organizing.",
+      "image": "/youth-leadership-workshop-students.jpg",
+      "status": "published"
+    },
+    {
+      "slug": "annual-fundraising-gala-2025-04-05",
+      "title": "Annual Fundraising Gala",
+      "date": "2025-04-05",
+      "time": "6:00 PM - 11:00 PM",
+      "location": "Grand Ballroom, Downtown Hotel",
+      "description": "An elegant evening celebrating our achievements and raising funds to support our mission of creating positive change in our community. Features dinner, live entertainment, and silent auction.",
+      "image": "/elegant-fundraising-gala-event.jpg",
+      "status": "published"
+    },
+    {
+      "slug": "spring-community-cleanup-2025-04-12",
+      "title": "Spring Community Clean-Up",
+      "date": "2025-04-12",
+      "time": "9:00 AM - 1:00 PM",
+      "location": "Riverside Park",
+      "description": "Join neighbors and volunteers for our quarterly community clean-up event. We'll provide all supplies and refreshments. Families welcome! Help us keep our community beautiful and sustainable.",
+      "image": "/placeholder.svg",
+      "status": "published"
+    },
+    {
+      "slug": "financial-literacy-workshop-2025-04-18",
+      "title": "Financial Literacy Workshop",
+      "date": "2025-04-18",
+      "time": "6:30 PM - 8:30 PM",
+      "location": "Community Center, Room B",
+      "description": "Learn essential financial skills including budgeting, saving strategies, and understanding credit. This free workshop is designed for adults of all financial backgrounds and experience levels.",
+      "image": "/placeholder.svg",
+      "status": "published"
+    },
+    {
+      "slug": "winter-coat-drive-2025-02-10",
+      "title": "Winter Coat Drive",
+      "date": "2025-02-10",
+      "time": "All Day",
+      "location": "Multiple Locations",
+      "description": "Successfully collected and distributed over 500 winter coats to families in need throughout our community.",
+      "image": "/placeholder.svg",
+      "status": "published"
+    }
+  ]
+}
+
